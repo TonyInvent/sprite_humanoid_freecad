@@ -6,7 +6,9 @@ waist assembly. The redesigned chest houses two 4 Ah batteries and includes
 mounts for the electronics.
 
 <p align="center">
-  <img src="sprite_photo.png" width="420" alt="Full-body view of the Sprite V2 assembly in FreeCAD">
+  <img src="sprite_photo.png" width="420" alt="Sprite V2 with exposed chest frame, waist linkages, pelvis, right arm and right leg">
+  <br>
+  <em>The chest, waist and front pelvis covers are hidden. The robot’s right arm and leg (left in the image) show the motors and linkages.</em>
 </p>
 
 ## Open the assembly
