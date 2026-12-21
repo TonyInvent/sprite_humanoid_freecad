@@ -1,31 +1,45 @@
-# Sprite Humanoid FreeCAD
+# Sprite Humanoid V2 (32 DoF)
 
-![Sprite humanoid FreeCAD assembly](sprite_photo.png)
+The `V2_32DoF` branch contains the December 11, 2026 FreeCAD design for
+Sprite V2, a humanoid robot with 32 degrees of freedom. V2 adds a dedicated
+waist assembly. The redesigned chest houses two 4 Ah batteries and includes
+mounts for the electronics.
 
-FreeCAD source files for the Sprite humanoid hardware structure.
+<p align="center">
+  <img src="sprite_photo.png" width="420" alt="Full-body view of the Sprite V2 assembly in FreeCAD">
+</p>
 
-The files in this repository are released as hardware design source under the
-CERN Open Hardware Licence Version 2 - Strongly Reciprocal
-(`CERN-OHL-S-2.0`). This is a strong reciprocal open hardware license intended
-for design materials and physical products derived from them.
+## Open the assembly
 
-Source location:
+1. [Download the V2_32DoF ZIP](https://github.com/TonyInvent/sprite_humanoid_freecad/archive/refs/heads/V2_32DoF.zip)
+   and extract it, or clone the branch with the command below.
+2. Keep all `.FCStd` files together. The assembly uses relative links to
+   load its parts and subassemblies.
+3. Open [`00-SPRITE.FCStd`](00-SPRITE.FCStd) in FreeCAD 1.1. Use **Fit all**
+   to bring the full robot into view.
 
-https://github.com/BeijingDynamics/sprite_humanoid_freecad
+```sh
+git clone --branch V2_32DoF --single-branch https://github.com/TonyInvent/sprite_humanoid_freecad.git
+```
 
-## Contents
+## Explore the design
 
-- `00-SPRITE.FCStd`: top-level Sprite assembly.
-- `01-*`, `02-*`, `03-*`, `04-*`, `05-*`: subsystem, link, joint, motor,
-  bearing, and fastener FreeCAD source files.
+| Subsystem | FreeCAD files |
+| --- | --- |
+| Waist mechanism | [`01-WAIST.FCStd`](01-WAIST.FCStd), [`02-WAIST-UP.FCStd`](02-WAIST-UP.FCStd), [`03-WAIST-LINK.FCStd`](03-WAIST-LINK.FCStd) |
+| Pelvis and legs | [`01-PELVIS.FCStd`](01-PELVIS.FCStd), [`02-LEG-LEFT.FCStd`](02-LEG-LEFT.FCStd), [`02-LEG-RIGHT.FCStd`](02-LEG-RIGHT.FCStd) |
+| Upper body | [`01-UPPER.FCStd`](01-UPPER.FCStd), [`02-CHEST.FCStd`](02-CHEST.FCStd), [`02-HEAD.FCStd`](02-HEAD.FCStd) |
+| Arms | [`02-ARM-LEFT.FCStd`](02-ARM-LEFT.FCStd), [`02-ARM-RIGHT.FCStd`](02-ARM-RIGHT.FCStd) |
 
 ## License Notice
 
 Copyright (C) 2026 BeijingDynamics.
 
 These hardware design source files are licensed under the CERN Open Hardware
-Licence Version 2 - Strongly Reciprocal. See `LICENSE` for the full license
-text.
+Licence Version 2 - Strongly Reciprocal (`CERN-OHL-S-2.0`). See
+[`LICENSE`](LICENSE) for the full license text.
+
+[Original source location](https://github.com/BeijingDynamics/sprite_humanoid_freecad)
 
 The design files and any products made from them are provided without warranty.
 Verify dimensions, materials, fasteners, loads, clearances, manufacturing
